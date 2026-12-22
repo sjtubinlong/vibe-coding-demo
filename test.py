@@ -1,2 +1,3 @@
 print('hello, world')
-print('xxxxx')
+print('xxx')
+print('yyy')
