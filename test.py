@@ -1,3 +1,3 @@
-import json
-print('hello')
-print('world')
+print('hello, world')
+print('xxx')
+print('yyy')
